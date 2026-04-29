@@ -6,7 +6,7 @@ info:
     clause extraction, similarity matching, and conflict detection between documents.
   version: 1.0.0
   contact:
-    name: VeritasShield Team
+    name: VeritasShield Teams
 
 servers:
   - url: http://localhost:8000
