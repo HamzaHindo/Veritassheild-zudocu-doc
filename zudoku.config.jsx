@@ -1,7 +1,8 @@
 /** @type {import('zudoku').ZudokuConfig} */
 const config = {
     basePath: '/Veritassheild-zudocu-doc/',  // 👈 ADD THIS LINE (replace 'zudocu' with your exact repo name)
-
+    base: "/Veritassheild-zudocu-doc/",
+    publicPath: "/Veritassheild-zudocu-doc/",
     site: {
         logo: {
             src: { light: "/logo-light.svg", dark: "/logo-dark.svg" },
